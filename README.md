@@ -5,8 +5,8 @@
 <img src="assets/demo.gif" alt="The agent's view as it clears 2-1 and plays 2-2 in an evaluation run" align="right" height="220"/>
 
 [![Python](https://img.shields.io/badge/3.14.5-3572a5?logo=python&logoColor=white)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-purple)](https://github.com/MihaiStreames/Downwell.AI)
-[![License: MIT](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://opensource.org/licenses/MIT)
+[![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows-purple)](https://github.com/MihaiStreames/downwell-ai)
+[![License](https://img.shields.io/github/license/MihaiStreames/downwell-ai?label=license)](LICENSE)
 
 DQN agent for [Downwell](https://store.steampowered.com/app/360740/Downwell/).
 
@@ -80,17 +80,9 @@ Each run writes to `runs/downwell-seed<seed>-<timestamp>/`:
 | `weights-*.pt`  | weights every 100k steps, ~1.1 MB each                        |
 | `final.pt`      | weights at the last step                                      |
 
-## How it works
-
-The environment, reward and learning setup are being written up as a paper in [`docs/paper/main.typ`](docs/paper/main.typ) (TODO, a draft).
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+MIT. See [LICENSE](LICENSE).
 
 <div align="center">
   Made with ❤️
