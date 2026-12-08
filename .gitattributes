@@ -1,32 +1,9 @@
-# enforce LF line endings
 * text=auto eol=lf
 
-# explicit binary types
 *.png binary
 *.jpg binary
 *.jpeg binary
 *.gif binary
 *.ico binary
-*.pth binary
-*.pyc binary
 *.pdf binary
-
-# python
-*.py text eol=lf
-*.pyi text eol=lf
-*.toml text eol=lf
-*.lock text eol=lf
-
-# config / data
-*.json text eol=lf
-*.yaml text eol=lf
-*.yml text eol=lf
-*.csv text eol=lf
-*.md text eol=lf
-*.txt text eol=lf
-
-# docs, counted in the github language bar, which skips markup by default
-*.typ text eol=lf linguist-detectable
-
-# shell
-*.sh text eol=lf
+*.pth binary
