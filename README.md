@@ -5,7 +5,6 @@
 <img src="assets/demo.gif" alt="The agent's view as it clears 2-1 and plays 2-2 in an evaluation run" align="right" height="220"/>
 
 [![Python](https://img.shields.io/badge/3.14.5-3572a5?logo=python&logoColor=white)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/platform-linux%20%7C%20windows-purple)](https://github.com/MihaiStreames/downwell-ai)
 [![License](https://img.shields.io/github/license/MihaiStreames/downwell-ai?label=license)](LICENSE)
 
 DQN agent for [Downwell](https://store.steampowered.com/app/360740/Downwell/).
